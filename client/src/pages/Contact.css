@@ -1,0 +1,32 @@
+section>h2 {
+    text-align: center;
+    margin-top: 3.5rem;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+}
+
+
+section>p {
+    display: block;
+    margin: 3rem auto 2rem auto;
+    max-width: 700px;
+    background: #f5f5f5;
+    border-radius: 20px;
+    border: 2px solid #e0e0e0;
+    box-shadow: 0 4px 16px rgba(128, 128, 128, 0.12);
+    padding: 2rem 2rem;
+    text-align: justify;
+    color: #333;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    section>p {
+        padding: 1rem 0.5rem;
+        font-size: 1rem;
+    }
+}

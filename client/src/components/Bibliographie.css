@@ -1,0 +1,121 @@
+/* Section globale */
+.bibliographie-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Titre de la section */
+.bibliographie-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 40px;
+    animation: fadeInDown 0.8s ease-out;
+}
+
+/* Carte de projet */
+.project-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Titre du projet */
+.project-title {
+    font-size: 1.6rem;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+/* Description */
+.project-description {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Technologies utilisées */
+.project-tech {
+    font-style: italic;
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+/* Lien GitHub */
+.project-link {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: #2c3e50;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.project-link:hover {
+    background-color: #1abc9c;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .project-card {
+        padding: 20px;
+    }
+
+    .bibliographie-title {
+        font-size: 2rem;
+    }
+
+    .project-title {
+        font-size: 1.4rem;
+    }
+
+    .project-description {
+        font-size: 0.95rem;
+    }
+
+    .project-link {
+        font-size: 0.95rem;
+    }
+}

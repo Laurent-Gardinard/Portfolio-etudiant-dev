@@ -1,0 +1,32 @@
+/* src/pages/About.css */
+
+/* ----- Conteneur principal ----- */
+.about-section {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(128, 128, 128, 0.25);
+    color: #333;
+    line-height: 1.7;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+/* ----- Animation d’apparition ----- */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ----- Titre ----- */
+
+/* ----- Justification des paragraphes ----- */
+.about-paragraph {
+    text-align: justify;
+    margin-bottom: 1.5rem;
+}
